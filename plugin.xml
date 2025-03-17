@@ -168,10 +168,6 @@
 		<header-file src="src/ios/FirebasePlugin.h" />
 		<source-file src="src/ios/FirebasePlugin.m" />
 		<header-file src="src/ios/FirebaseWrapper.h" />
-		<header-file src="src/ios/FirebasePluginMessageReceiver.h" />
-		<source-file src="src/ios/FirebasePluginMessageReceiver.m" />
-		<header-file src="src/ios/FirebasePluginMessageReceiverManager.h" />
-		<source-file src="src/ios/FirebasePluginMessageReceiverManager.m" />
 
 		<framework src="AuthenticationServices.framework" />
 
@@ -189,8 +185,8 @@
 				<pod name="FirebaseMessaging" spec="12.3.0"/>
 				<pod name="FirebasePerformance" spec="12.3.0"/>
 				<pod name="FirebaseRemoteConfig" spec="12.3.0"/>
-				<pod name="FirebaseInAppMessaging" spec="12.3.0-beta"/>
-				<pod name="FirebaseFirestore" spec="12.3.0"/>
+				<!--<pod name="FirebaseInAppMessaging" spec="12.3.0-beta"/>-->
+				<!--<pod name="FirebaseFirestore" spec="12.3.0"/>-->
 				<pod name="FirebaseCrashlytics" spec="12.3.0"/>
 				<pod name="FirebaseFunctions" spec="12.3.0"/>
 				<pod name="FirebaseInstallations" spec="12.3.0"/>
